@@ -22,11 +22,11 @@ AI 로 빨라질수록, 코드를 판단하는 눈이 더 중요해진다고 생
 [Blog](https://youngsu5582.today)
 
 **Latest Posts**
-- [KafkaProducer - send](https://www.youngsu5582.today/posts/kafka-producer-send) · 26.12.03
 - [Reactor Netty Direct memory 장애 탐구(2) - OOM 은 났는데, 요청이 왜 끝나지 않았는가](https://www.youngsu5582.today/posts/netty-direct-memory-oom-request-block) · 26.11.29
 - [Reactor Netty Direct memory 장애 탐구(1) - Direct memory 는 어떻게 잡히고 풀리는가](https://www.youngsu5582.today/posts/netty-direct-memory-allocate-and-release) · 26.11.26
+- [Claude Code 하네스 구축기(1) - 폴더 구조와 hook 으로 규칙 지키게 하기](https://www.youngsu5582.today/posts/harness-first-folder-and-hooks) · 26.11.22
 
 **Recent Notes**
+- [KafkaProducer - send](https://www.youngsu5582.today/notes/kafka-producer-send-en) · kafka, producer · 26.12.03
+- [KafkaProducer - send](https://www.youngsu5582.today/notes/kafka-producer-send) · kafka, producer · 26.12.03
 - [Kafka 복제 동작 원리 - ISR, High Watermark, acks](https://www.youngsu5582.today/notes/kafka-isr-and-high-watermark) · kafka, producer · 26.11.30
-- [TLS - Handshake, 데이터 전송](https://www.youngsu5582.today/notes/tls-handshake) · tls, handshake · 26.11.23
-- [well-known 과 oauth authorization server](https://www.youngsu5582.today/notes/well-known) · http, auth · 26.11.18
