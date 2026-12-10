@@ -27,6 +27,6 @@ AI 로 빨라질수록, 코드를 판단하는 눈이 더 중요해진다고 생
 - [Claude Code 하네스 구축기(1) - 폴더 구조와 hook 으로 규칙 지키게 하기](https://www.youngsu5582.today/posts/harness-first-folder-and-hooks) · 26.11.22
 
 **Recent Notes**
-- [KafkaProducer - send](https://www.youngsu5582.today/notes/kafka-producer-send-en) · kafka, producer · 26.12.03
 - [KafkaProducer - send](https://www.youngsu5582.today/notes/kafka-producer-send) · kafka, producer · 26.12.03
 - [Kafka 복제 동작 원리 - ISR, High Watermark, acks](https://www.youngsu5582.today/notes/kafka-isr-and-high-watermark) · kafka, producer · 26.11.30
+- [TLS - Handshake, 데이터 전송](https://www.youngsu5582.today/notes/tls-handshake) · tls, handshake · 26.11.23
